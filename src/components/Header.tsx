@@ -47,10 +47,10 @@ export function Header({ services, phone, tel }: { services: NavService[]; phone
     <>
       <header className={`header${scrolled ? ' is-scrolled' : ''}`}>
         <div className="container header__inner">
-          <Link href="/" className="brand" aria-label="Binary Crafters home">
+          <Link href="/" className="brand" aria-label="BINARYCRAFTERS home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/mark-dark.png" alt="" width={52} height={30} />
-            <span>Binary Crafters</span>
+            <span>BINARYCRAFTERS</span>
           </Link>
 
           <nav className="nav" aria-label="Main">
@@ -113,7 +113,7 @@ export function Header({ services, phone, tel }: { services: NavService[]; phone
           <Link href="/" className="brand">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/mark-dark.png" alt="" width={52} height={30} />
-            <span>Binary Crafters</span>
+            <span>BINARYCRAFTERS</span>
           </Link>
           <button className="burger" aria-label="Close menu" onClick={() => setOpen(false)}>
             <Icon name="close" />

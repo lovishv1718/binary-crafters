@@ -16,7 +16,7 @@ export function Footer({ settings, services }: { settings: SiteSetting; services
             <Link href="/" className="brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/brand/mark.png" alt="" width={52} height={30} />
-              <span>Binary Crafters</span>
+              <span>BINARYCRAFTERS</span>
             </Link>
             <p className="footer__about">
               A Vancouver digital agency. Websites, SEO, ads and automation for businesses that want more
@@ -93,7 +93,7 @@ export function Footer({ settings, services }: { settings: SiteSetting; services
         </div>
 
         <div className="footer__bottom">
-          <span>© {year} Binary Crafters. All rights reserved.</span>
+          <span>© {year} BINARYCRAFTERS. All rights reserved.</span>
           <span style={{ display: 'flex', gap: 20 }}>
             <Link href="/results">Results</Link>
             <Link href="/blog">Blog</Link>

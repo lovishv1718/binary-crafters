@@ -10,7 +10,7 @@ import { getClient, getServices } from '@/lib/payload'
 export const metadata: Metadata = {
   title: 'Results',
   description:
-    'Client results from Binary Crafters: websites, SEO, Google Ads, Meta Ads, branding and more.',
+    'Client results from BINARYCRAFTERS: websites, SEO, Google Ads, Meta Ads, branding and more.',
 }
 
 type Props = { searchParams: Promise<{ service?: string }> }

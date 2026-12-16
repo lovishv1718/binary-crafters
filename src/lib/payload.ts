@@ -30,4 +30,10 @@ export const formatDate = (iso?: string | null, opts: Intl.DateTimeFormatOptions
       )
     : ''
 
-export const telHref = (phone?: string | null) => `tel:+1${(phone ?? '').replace(/\D/g, '')}`
+// Numbers written with a country code (e.g. "+91 70095 85170") are dialled as written;
+// numbers without one are treated as North American (+1).
+export const telHref = (phone?: string | null) => {
+  const value = (phone ?? '').trim()
+  const digits = value.replace(/\D/g, '')
+  return value.startsWith('+') ? `tel:+${digits}` : `tel:+1${digits}`
+}

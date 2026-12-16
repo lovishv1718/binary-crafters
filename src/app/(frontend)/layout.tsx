@@ -18,13 +18,13 @@ export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: {
-    default: 'Binary Crafters | Web Design, SEO & Ads Agency in Vancouver',
-    template: '%s | Binary Crafters',
+    default: 'BINARYCRAFTERS | Web Design, SEO & Ads Agency in Vancouver',
+    template: '%s | BINARYCRAFTERS',
   },
   description:
-    'Binary Crafters is a Vancouver digital agency building websites, SEO, Google and Meta ad campaigns, branding and automation for growing businesses.',
+    'BINARYCRAFTERS is a Vancouver digital agency building websites, SEO, Google and Meta ad campaigns, branding and automation for growing businesses.',
   icons: { icon: '/brand/icon.png', apple: '/brand/icon.png' },
-  openGraph: { siteName: 'Binary Crafters', type: 'website', locale: 'en_CA' },
+  openGraph: { siteName: 'BINARYCRAFTERS', type: 'website', locale: 'en_CA' },
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

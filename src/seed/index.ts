@@ -60,7 +60,7 @@ const password = process.env.SEED_ADMIN_PASSWORD
 if (email && password) {
   const users = await payload.count({ collection: 'users' })
   if (users.totalDocs === 0) {
-    await payload.create({ collection: 'users', data: { email, password, name: 'Binary Crafters Team' } })
+    await payload.create({ collection: 'users', data: { email, password, name: 'BINARYCRAFTERS Team' } })
     payload.logger.info(`Created admin user ${email}`)
   }
 }
@@ -69,8 +69,8 @@ payload.logger.info('Seeding site settings…')
 await payload.updateGlobal({
   slug: 'site-settings',
   data: {
-    phone: '604-603-2201',
-    email: 'info@binarycrafters.com',
+    phone: '+91 7009585170',
+    email: 'craftersbinary@gmail.com',
     location: 'Vancouver, Canada',
     hours: 'Mon–Fri, 9am–6pm PT',
     facebook: 'https://www.facebook.com/share/14tRdAZwTky/',
@@ -153,7 +153,7 @@ for (const [i, p] of posts.entries()) {
       category: categoryIds[p.category],
       coverImage: cover,
       publishedAt: p.date,
-      author: 'Binary Crafters Team',
+      author: 'BINARYCRAFTERS Team',
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       content: toLexical(p.body) as any,
       _status: 'published',

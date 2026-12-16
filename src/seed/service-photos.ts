@@ -21,7 +21,7 @@ for (const service of services) {
   const data = fs.readFileSync(file)
   const media = await payload.create({
     collection: 'media',
-    data: { alt: `${service.title} by Binary Crafters` },
+    data: { alt: `${service.title} by BINARYCRAFTERS` },
     file: { data, mimetype: 'image/jpeg', name: `service-${service.slug}.jpg`, size: data.length },
   })
   const old = service.coverImage

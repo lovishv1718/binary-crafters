@@ -1,4 +1,4 @@
-# Binary Crafters – built server
+# BINARYCRAFTERS – built server
 
 Generated automatically from `main` by GitHub Actions. Do not edit this branch by hand.
 

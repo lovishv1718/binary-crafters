@@ -36,7 +36,7 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
     meta: {
-      titleSuffix: ' · Binary Crafters',
+      titleSuffix: ' · BINARYCRAFTERS',
       icons: [{ rel: 'icon', type: 'image/png', url: '/brand/icon.png' }],
     },
     components: {
@@ -54,7 +54,7 @@ export default buildConfig({
   email: process.env.SMTP_HOST
     ? nodemailerAdapter({
         defaultFromAddress: process.env.SMTP_FROM || process.env.SMTP_USER || 'info@binarycrafters.com',
-        defaultFromName: 'Binary Crafters Website',
+        defaultFromName: 'BINARYCRAFTERS Website',
         transportOptions: {
           host: process.env.SMTP_HOST,
           port: Number(process.env.SMTP_PORT || 465),

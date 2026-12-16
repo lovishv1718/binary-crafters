@@ -17,8 +17,8 @@ export const SiteSettings: GlobalConfig = {
         {
           label: 'Contact',
           fields: [
-            { name: 'phone', type: 'text', defaultValue: '604-603-2201' },
-            { name: 'email', type: 'email', defaultValue: 'info@binarycrafters.com' },
+            { name: 'phone', type: 'text', defaultValue: '+91 7009585170' },
+            { name: 'email', type: 'email', defaultValue: 'craftersbinary@gmail.com' },
             { name: 'location', type: 'text', defaultValue: 'Vancouver, Canada' },
             { name: 'hours', type: 'text', defaultValue: 'Mon–Fri, 9am–6pm PT' },
           ],
