@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'How BINARYCRAFTERS collects, uses and protects personal information.',
 }
 
-// Plain-language policy written for Canada (PIPEDA). Have it reviewed before relying on it legally.
+// Plain-language policy, not tied to one country's law. Have it reviewed before relying on it legally.
 const LAST_UPDATED = 'October 31, 2026'
 
 export default async function PrivacyPage() {
@@ -28,9 +28,9 @@ export default async function PrivacyPage() {
           <div className="prose">
             <h2>Who we are</h2>
             <p>
-              BINARYCRAFTERS is a digital agency based in {settings.location}. In this policy, &quot;we&quot;,
-              &quot;us&quot; and &quot;our&quot; mean BINARYCRAFTERS. We follow Canada&apos;s Personal Information
-              Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy laws.
+              BINARYCRAFTERS is a digital agency{settings.location ? ` based in ${settings.location}` : ''}. In this
+              policy, &quot;we&quot;, &quot;us&quot; and &quot;our&quot; mean BINARYCRAFTERS. We follow the privacy
+              laws that apply to us.
             </p>
 
             <h2>What we collect</h2>
@@ -63,7 +63,7 @@ export default async function PrivacyPage() {
             <p>
               We only share information with trusted service providers that help us run this website and our
               business, such as our website host, database and email providers, and analytics tools. They may
-              store data on servers outside Canada, including in the United States, and must protect it in line
+              store data on servers in other countries, and must protect it in line
               with this policy. We may also disclose information if required by law.
             </p>
 
@@ -101,8 +101,8 @@ export default async function PrivacyPage() {
               </li>
             </ul>
             <p>
-              If you are not satisfied with our response, you can contact the Office of the Privacy Commissioner
-              of Canada at <a href="https://www.priv.gc.ca">priv.gc.ca</a>.
+              If you are not satisfied with our response, you can contact the data protection authority in your
+              country.
             </p>
 
             <h2>Changes to this policy</h2>

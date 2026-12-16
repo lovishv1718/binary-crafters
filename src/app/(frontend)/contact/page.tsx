@@ -9,7 +9,7 @@ import { ContactForm } from './ContactForm'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'Book a free strategy call with BINARYCRAFTERS in Vancouver. Call +91 7009585170 or send us a message.',
+  description: 'Book a free strategy call with BINARYCRAFTERS. Call +91 7009585170 or send us a message.',
 }
 
 type Props = { searchParams: Promise<{ service?: string }> }
@@ -56,15 +56,17 @@ export default async function ContactPage({ searchParams }: Props) {
                   </a>
                 </div>
               </li>
-              <li>
-                <span className="mega__icon">
-                  <Icon name="pin" />
-                </span>
-                <div>
-                  <small>Studio</small>
-                  <strong>{settings.location}</strong>
-                </div>
-              </li>
+              {settings.location ? (
+                <li>
+                  <span className="mega__icon">
+                    <Icon name="pin" />
+                  </span>
+                  <div>
+                    <small>Studio</small>
+                    <strong>{settings.location}</strong>
+                  </div>
+                </li>
+              ) : null}
               {settings.hours ? (
                 <li>
                   <span className="mega__icon">

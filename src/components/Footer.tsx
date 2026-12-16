@@ -19,7 +19,7 @@ export function Footer({ settings, services }: { settings: SiteSetting; services
               <span>BINARYCRAFTERS</span>
             </Link>
             <p className="footer__about">
-              A Vancouver digital agency. Websites, SEO, ads and automation for businesses that want more
+              A digital agency. Websites, SEO, ads and automation for businesses that want more
               customers.
             </p>
             <div className="socials">
@@ -78,10 +78,12 @@ export function Footer({ settings, services }: { settings: SiteSetting; services
                 <Icon name="mail" size={17} />
                 <a href={`mailto:${settings.email}`}>{settings.email}</a>
               </li>
-              <li>
-                <Icon name="pin" size={17} />
-                <span>{settings.location}</span>
-              </li>
+              {settings.location ? (
+                <li>
+                  <Icon name="pin" size={17} />
+                  <span>{settings.location}</span>
+                </li>
+              ) : null}
               {settings.hours ? (
                 <li>
                   <Icon name="clock" size={17} />

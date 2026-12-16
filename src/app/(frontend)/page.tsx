@@ -79,9 +79,7 @@ export default async function HomePage() {
         </div>
         <div className="container hero__inner">
           <div>
-            <span className="hero-pill">
-              <b>Vancouver</b> Web, SEO & Ads Agency
-            </span>
+            <span className="hero-pill">Web, SEO & Ads Agency</span>
             <h1>{titleNode}</h1>
             <p className="lead">{settings.heroSubtitle}</p>
             <div className="hero__actions">
@@ -98,9 +96,6 @@ export default async function HomePage() {
               </span>
               <span>
                 <Icon name="check" size={18} strokeWidth={2.2} /> No long-term contracts
-              </span>
-              <span>
-                <Icon name="check" size={18} strokeWidth={2.2} /> Local Vancouver team
               </span>
             </div>
           </div>
@@ -171,12 +166,12 @@ export default async function HomePage() {
               Your one team for websites, search <em>&amp; ads.</em>
             </h2>
             <p className="lead">
-              BINARYCRAFTERS is a Vancouver digital agency for growing businesses. Instead of juggling a web
+              BINARYCRAFTERS is a digital agency for growing businesses. Instead of juggling a web
               designer, an SEO company and an ads freelancer, you get one senior team that plans, builds and
               markets everything together, and measures it in leads and sales.
             </p>
             <ul className="checklist checklist--2">
-              {['Custom websites, no templates', 'Google & Meta certified ads', 'Clear monthly reporting', 'Vancouver-based team'].map(
+              {['Custom websites, no templates', 'Google & Meta certified ads', 'Clear monthly reporting'].map(
                 (t) => (
                   <li key={t}>
                     <span className="checklist__tick">
