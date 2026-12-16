@@ -130,7 +130,7 @@ export default async function HomePage() {
                   <>
                     <span className="hero-card__label" style={{ flex: 1 }}>
                       <b>{showcase.client}</b>
-                      {[showcase.industry, 'website by Binary Crafters'].filter(Boolean).join(' · ')}
+                      {[showcase.industry, 'website by BINARYCRAFTERS'].filter(Boolean).join(' · ')}
                     </span>
                     <span className="hero-card__go">
                       <Icon name="arrow-up-right" size={18} />
@@ -171,7 +171,7 @@ export default async function HomePage() {
               Your one team for websites, search <em>&amp; ads.</em>
             </h2>
             <p className="lead">
-              Binary Crafters is a Vancouver digital agency for growing businesses. Instead of juggling a web
+              BINARYCRAFTERS is a Vancouver digital agency for growing businesses. Instead of juggling a web
               designer, an SEO company and an ads freelancer, you get one senior team that plans, builds and
               markets everything together, and measures it in leads and sales.
             </p>
@@ -260,7 +260,7 @@ export default async function HomePage() {
         <div className="container">
           <div className="section-head section-head--split">
             <div data-reveal>
-              <span className="eyebrow">Why Binary Crafters</span>
+              <span className="eyebrow">Why BINARYCRAFTERS</span>
               <h2 style={{ marginTop: 14 }}>Built on strategy. Backed by results.</h2>
             </div>
             <p className="lead" data-reveal>

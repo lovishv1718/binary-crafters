@@ -12,7 +12,7 @@ import type { Category } from '@/payload-types'
 
 export const metadata: Metadata = {
   title: 'Blog',
-  description: 'Practical advice on websites, SEO, ads and marketing automation from the Binary Crafters team.',
+  description: 'Practical advice on websites, SEO, ads and marketing automation from the BINARYCRAFTERS team.',
 }
 
 type Props = { searchParams: Promise<{ category?: string; page?: string }> }

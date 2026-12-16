@@ -9,7 +9,7 @@ import { ContactForm } from './ContactForm'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'Book a free strategy call with Binary Crafters in Vancouver. Call 604-603-2201 or send us a message.',
+  description: 'Book a free strategy call with BINARYCRAFTERS in Vancouver. Call +91 7009585170 or send us a message.',
 }
 
 type Props = { searchParams: Promise<{ service?: string }> }

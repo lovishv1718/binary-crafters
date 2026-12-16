@@ -10,7 +10,7 @@ import { stockPhotos } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Binary Crafters is a Vancouver digital agency of designers, developers and marketers.',
+  description: 'BINARYCRAFTERS is a Vancouver digital agency of designers, developers and marketers.',
 }
 
 const values = [
@@ -45,7 +45,7 @@ export default async function AboutPage() {
         crumbs={[{ href: '/', label: 'Home' }, { label: 'About' }]}
         eyebrow="About us"
         title="Designers, developers and marketers under one roof."
-        lead="Binary Crafters started with a simple frustration: business owners paying three different agencies that never talked to each other. So we built one team that does all of it."
+        lead="BINARYCRAFTERS started with a simple frustration: business owners paying three different agencies that never talked to each other. So we built one team that does all of it."
       />
 
       <section className="section">

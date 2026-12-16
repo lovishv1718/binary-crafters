@@ -1,7 +1,7 @@
 {
   "name": "binary-crafters",
   "version": "1.0.0",
-  "description": "Binary Crafters agency website with Payload CMS",
+  "description": "BINARYCRAFTERS agency website with Payload CMS",
   "license": "MIT",
   "type": "module",
   "scripts": {

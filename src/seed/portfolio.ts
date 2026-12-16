@@ -1,4 +1,4 @@
-// Replaces every result with Binary Crafters' real website portfolio.
+// Replaces every result with BINARYCRAFTERS' real website portfolio.
 // Screenshots come from scripts/portfolio-shots.mjs (cover.png, long-1.png, long-2.png, phones.png per site).
 //   SHOTS_DIR=path/to/shots npm run seed:portfolio
 import config from '@payload-config'

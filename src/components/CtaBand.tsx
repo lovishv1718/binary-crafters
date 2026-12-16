@@ -25,7 +25,7 @@ export async function CtaBand({
             <p>{text}</p>
           </div>
           <div className="cta-box__side">
-            <small>Call Binary Crafters</small>
+            <small>Call BINARYCRAFTERS</small>
             <a href={telHref(settings.phone)} className="cta-box__phone">
               {settings.phone}
             </a>

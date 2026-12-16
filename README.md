@@ -1,6 +1,6 @@
-# Binary Crafters website
+# BINARYCRAFTERS website
 
-Agency website for Binary Crafters (Vancouver), built with **Next.js** and **Payload CMS**.
+Agency website for BINARYCRAFTERS (Vancouver), built with **Next.js** and **Payload CMS**.
 The public site and the admin panel live in the same app.
 
 - Website: `http://localhost:3000`
@@ -56,7 +56,7 @@ Live at https://binary-crafters.vercel.app (Vercel project `binary-crafters`).
    For hosting on Vercel, switch to Postgres (`@payloadcms/db-postgres`, for example Neon) and a storage
    adapter for uploads (`@payloadcms/storage-vercel-blob` or S3). A VPS can keep SQLite and `media/`.
 4. Set `PAYLOAD_SECRET` to a long random string and `NEXT_PUBLIC_SITE_URL` to the real domain.
-5. Optional: add an email adapter so new enquiries are emailed to info@binarycrafters.com.
+5. Optional: add an email adapter so new enquiries are emailed to craftersbinary@gmail.com.
 
 ## Project layout
 

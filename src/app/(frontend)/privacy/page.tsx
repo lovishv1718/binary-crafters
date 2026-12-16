@@ -6,7 +6,7 @@ import { getSettings, telHref } from '@/lib/payload'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'How Binary Crafters collects, uses and protects personal information.',
+  description: 'How BINARYCRAFTERS collects, uses and protects personal information.',
 }
 
 // Plain-language policy written for Canada (PIPEDA). Have it reviewed before relying on it legally.
@@ -21,15 +21,15 @@ export default async function PrivacyPage() {
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Privacy Policy' }]}
         eyebrow="Legal"
         title="Privacy Policy"
-        lead={`Last updated ${LAST_UPDATED}. This policy explains what personal information Binary Crafters collects through this website, why, and how we protect it.`}
+        lead={`Last updated ${LAST_UPDATED}. This policy explains what personal information BINARYCRAFTERS collects through this website, why, and how we protect it.`}
       />
       <section className="section">
         <div className="container">
           <div className="prose">
             <h2>Who we are</h2>
             <p>
-              Binary Crafters is a digital agency based in {settings.location}. In this policy, &quot;we&quot;,
-              &quot;us&quot; and &quot;our&quot; mean Binary Crafters. We follow Canada&apos;s Personal Information
+              BINARYCRAFTERS is a digital agency based in {settings.location}. In this policy, &quot;we&quot;,
+              &quot;us&quot; and &quot;our&quot; mean BINARYCRAFTERS. We follow Canada&apos;s Personal Information
               Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy laws.
             </p>
 

@@ -46,7 +46,7 @@ export const Posts: CollectionConfig = {
     {
       name: 'author',
       type: 'text',
-      defaultValue: 'Binary Crafters Team',
+      defaultValue: 'BINARYCRAFTERS Team',
       admin: { position: 'sidebar' },
     },
     {
