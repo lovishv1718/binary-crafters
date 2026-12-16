@@ -11,7 +11,7 @@ import { getServices } from '@/lib/payload'
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'Website design, SEO, Google and Meta ads, social media, branding, CRM automation, e-commerce and AI chatbots from one Vancouver team.',
+    'Website design, SEO, Google and Meta ads, social media, branding, CRM automation, e-commerce and AI chatbots from one team.',
 }
 
 export default async function ServicesPage() {

@@ -19,7 +19,7 @@ export const SiteSettings: GlobalConfig = {
           fields: [
             { name: 'phone', type: 'text', defaultValue: '+91 7009585170' },
             { name: 'email', type: 'email', defaultValue: 'craftersbinary@gmail.com' },
-            { name: 'location', type: 'text', defaultValue: 'Vancouver, Canada' },
+            { name: 'location', type: 'text', admin: { description: 'Optional. Leave empty to hide the location.' } },
             { name: 'hours', type: 'text', defaultValue: 'Mon–Fri, 9am–6pm PT' },
           ],
         },
@@ -55,7 +55,7 @@ export const SiteSettings: GlobalConfig = {
         {
           label: 'Home page',
           fields: [
-            { name: 'heroEyebrow', type: 'text', defaultValue: 'Digital studio · Vancouver' },
+            { name: 'heroEyebrow', type: 'text', defaultValue: 'Digital studio' },
             {
               name: 'heroTitle',
               type: 'text',

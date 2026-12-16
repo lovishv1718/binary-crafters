@@ -872,6 +872,9 @@ export interface SiteSetting {
   id: number;
   phone?: string | null;
   email?: string | null;
+  /**
+   * Optional. Leave empty to hide the location.
+   */
   location?: string | null;
   hours?: string | null;
   /**

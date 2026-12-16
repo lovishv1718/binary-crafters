@@ -10,7 +10,7 @@ import { stockPhotos } from '@/lib/photos'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'BINARYCRAFTERS is a Vancouver digital agency of designers, developers and marketers.',
+  description: 'BINARYCRAFTERS is a digital agency of designers, developers and marketers.',
 }
 
 const values = [
@@ -62,10 +62,10 @@ export default async function AboutPage() {
           <div data-reveal>
             <span className="eyebrow">Our story</span>
             <h2>
-              A Vancouver agency built around <em>your results.</em>
+              An agency built around <em>your results.</em>
             </h2>
             <p className="lead">
-              We work with trades, clinics, restaurants, retailers and online stores across Canada. Our job is
+              We work with trades, clinics, restaurants, retailers and online stores. Our job is
               simple: build a strong online presence and fill it with the right customers.
             </p>
             <p className="lead" style={{ marginTop: 16 }}>

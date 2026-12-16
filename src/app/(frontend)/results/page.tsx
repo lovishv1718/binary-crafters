@@ -45,7 +45,7 @@ export default async function ResultsPage({ searchParams }: Props) {
       <PageHero
         eyebrow="Our work"
         title="Websites and projects we've built for real businesses."
-        lead="A selection of recent client work across British Columbia and Alberta. Click any project to see the full desktop and mobile design, or visit the live site."
+        lead="A selection of recent client work. Click any project to see the full desktop and mobile design, or visit the live site."
       />
       <section className="section section--soft">
         <div className="container">

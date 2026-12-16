@@ -71,15 +71,14 @@ await payload.updateGlobal({
   data: {
     phone: '+91 7009585170',
     email: 'craftersbinary@gmail.com',
-    location: 'Vancouver, Canada',
     hours: 'Mon–Fri, 9am–6pm PT',
     facebook: 'https://www.facebook.com/share/14tRdAZwTky/',
     instagram: 'https://www.instagram.com/binarycrafters',
     twitter: '',
-    heroEyebrow: 'Digital studio · Vancouver, BC',
+    heroEyebrow: 'Digital studio',
     heroTitle: 'We build the websites and campaigns that bring in customers.',
     heroSubtitle:
-      'Design, search, ads and automation from one senior team in Vancouver. One plan, clear targets, and results measured in leads and sales.',
+      'Design, search, ads and automation from one senior team. One plan, clear targets, and results measured in leads and sales.',
     // Stats and testimonials are left empty on purpose: add only real, verifiable ones in the admin.
     stats: [],
   },

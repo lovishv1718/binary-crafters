@@ -18,13 +18,13 @@ export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: {
-    default: 'BINARYCRAFTERS | Web Design, SEO & Ads Agency in Vancouver',
+    default: 'BINARYCRAFTERS | Web Design, SEO & Ads Agency',
     template: '%s | BINARYCRAFTERS',
   },
   description:
-    'BINARYCRAFTERS is a Vancouver digital agency building websites, SEO, Google and Meta ad campaigns, branding and automation for growing businesses.',
+    'BINARYCRAFTERS is a digital agency building websites, SEO, Google and Meta ad campaigns, branding and automation for growing businesses.',
   icons: { icon: '/brand/icon.png', apple: '/brand/icon.png' },
-  openGraph: { siteName: 'BINARYCRAFTERS', type: 'website', locale: 'en_CA' },
+  openGraph: { siteName: 'BINARYCRAFTERS', type: 'website' },
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
@@ -44,9 +44,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <span className="topbar__item">
                 <span className="topbar__dot" /> Free strategy call for new clients
               </span>
-              <span className="topbar__item topbar__hide-sm">
-                <Icon name="pin" size={15} /> {settings.location}
-              </span>
+              {settings.location ? (
+                <span className="topbar__item topbar__hide-sm">
+                  <Icon name="pin" size={15} /> {settings.location}
+                </span>
+              ) : null}
             </div>
             <div className="topbar__group">
               <a className="topbar__item topbar__hide-sm" href={`mailto:${settings.email}`}>
