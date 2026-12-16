@@ -1,5 +1,5 @@
 var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/(payload)/api/graphql-playground/route.js")
-R.c("server/chunks/[root-of-the-server]__0eelm0d._.js")
+R.c("server/chunks/[root-of-the-server]__0z-cmz8._.js")
 R.c("server/chunks/[root-of-the-server]__1k21jnn._.js")
 R.c("server/chunks/_103dhjt._.js")
 R.c("server/chunks/[root-of-the-server]__15bjnu5._.js")
