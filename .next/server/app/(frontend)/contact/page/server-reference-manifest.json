@@ -1,6 +1,6 @@
 {
   "node": {
-    "60ba4f7ba0e610d86667bd6abc8f8f2da3eaaf7296": {
+    "60e077199c5dda4279a0bacccc7b3ed0942729302f": {
       "workers": {
         "app/(frontend)/contact/page": {
           "moduleId": 210318,
